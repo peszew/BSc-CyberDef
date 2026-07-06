@@ -1,0 +1,27 @@
+# Python compiler files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Gateway keys and run state
+gateway/config.py
+gateway/.last_seq
+
+# Build files (firmware compilation)
+Build/
+build/
+bin/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+
+# Editor and OS files
+.vscode/
+.vs/
+.idea/
+Thumbs.db
+ehthumbs.db
+Desktop.ini
